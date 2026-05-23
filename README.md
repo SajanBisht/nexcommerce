@@ -175,7 +175,9 @@ This project focuses on mastering:
 ---
 
 
-## Architecture(folder structure)
+## Architecture (Folder Structure)
+
+```text
 nexcommerce/
 │
 ├── services/
@@ -211,6 +213,7 @@ nexcommerce/
 ├── docker-compose.yml
 ├── README.md
 └── .gitignore
+```
 
 # License
 
